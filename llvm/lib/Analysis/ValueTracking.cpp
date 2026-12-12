@@ -86,6 +86,8 @@
 
 using namespace llvm;
 using namespace llvm::PatternMatch;
+// YB: needed for earlier build stages on macOS to build.
+using namespace llvm::PatternMatchHelpers;
 
 // Controls the number of uses of the value searched for possible
 // dominating comparisons.
