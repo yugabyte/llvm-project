@@ -53,6 +53,8 @@
 
 using namespace llvm;
 using namespace PatternMatch;
+// YB: needed for earlier build stages on macOS to build.
+using namespace PatternMatchHelpers;
 
 namespace llvm {
 extern cl::opt<bool> ProfcheckDisableMetadataFixes;

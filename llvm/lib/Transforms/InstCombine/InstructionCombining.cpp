@@ -113,6 +113,8 @@
 
 using namespace llvm;
 using namespace llvm::PatternMatch;
+// YB: needed for earlier build stages on macOS to build.
+using namespace llvm::PatternMatchHelpers;
 
 STATISTIC(NumWorklistIterations,
           "Number of instruction combining iterations performed");

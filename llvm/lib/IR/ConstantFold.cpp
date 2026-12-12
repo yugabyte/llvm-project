@@ -32,6 +32,8 @@
 #include "llvm/Support/ErrorHandling.h"
 using namespace llvm;
 using namespace llvm::PatternMatch;
+// YB: needed for earlier build stages on macOS to build.
+using namespace llvm::PatternMatchHelpers;
 
 //===----------------------------------------------------------------------===//
 //                ConstantFold*Instruction Implementations

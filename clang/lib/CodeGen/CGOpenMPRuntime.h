@@ -2357,7 +2357,8 @@ public:
 
 } // namespace CodeGen
 // Utility for openmp doacross clause kind
-namespace {
+// YB: removed anonymous namespace for earlier stages on macOS to build.
+// namespace {
 template <typename T> class OMPDoacrossKind {
 public:
   bool isSink(const T *) { return false; }
@@ -2383,7 +2384,7 @@ public:
            C->getDependenceType() == OMPC_DOACROSS_sink_omp_cur_iteration;
   }
 };
-} // namespace
+// } // namespace
 } // namespace clang
 
 #endif
